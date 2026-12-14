@@ -1,0 +1,7 @@
+name: Debug kidDo cartridge
+year: 2026
+description:
+  - Debug cartridge for developing and debugging kidDo hardware and software.
+url: https://kid-do.org/cartridges/debug
+github: https://github.com/rc-kid/kiddo
+status: active

@@ -1,0 +1,7 @@
+name: Multimeter kidDo cartridge
+year: 2026
+description:
+  - Cartridge turning the kidDo handheld computer into a simple multimeter.
+url: https://kid-do.org/cartridges/multimeter
+github: https://github.com/rc-kid/kiddo
+status: active

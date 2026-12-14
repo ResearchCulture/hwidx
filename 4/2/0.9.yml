@@ -1,0 +1,7 @@
+name: Basic kidDo cartridge
+year: 2026
+description:
+  - Basic cartridge for the kidDo handheld computer, used for storing and sharing creations.
+url: https://kid-do.org/cartridges/basic
+github: https://github.com/rc-kid/kiddo
+status: active

@@ -1,0 +1,7 @@
+name: Scope kidDo cartridge
+year: 2026
+description:
+  - Cartridge turning the kidDo handheld computer into a simple oscilloscope.
+url: https://kid-do.org/cartridges/scope
+github: https://github.com/rc-kid/kiddo
+status: active
