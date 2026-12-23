@@ -1,0 +1,7 @@
+name: Jacdac kidDo cartridge
+year: 2026
+description:
+  - Cartridge adding Jacdac connectivity to the kidDo handheld computer.
+url: https://kid-do.org/cartridges/jacdac
+github: https://github.com/rc-kid/kiddo
+status: active

@@ -1,0 +1,7 @@
+name: WiFi kidDo cartridge
+year: 2026
+description:
+  - Cartridge adding WiFi and Bluetooth connectivity to the kidDo handheld computer.
+url: https://kid-do.org/cartridges/wifi
+github: https://github.com/rc-kid/kiddo
+status: active
